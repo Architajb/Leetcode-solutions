@@ -16,6 +16,7 @@
 | ------- | ------- |
 | [0018-4sum](https://github.com/Architajb/Leetcode-solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Architajb/Leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0541-reverse-string-ii](https://github.com/Architajb/Leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -65,6 +66,7 @@
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
+| [0541-reverse-string-ii](https://github.com/Architajb/Leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Architajb/Leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2325-decode-the-message](https://github.com/Architajb/Leetcode-solutions/tree/main/2325-decode-the-message/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/Architajb/Leetcode-solutions/tree/main/2785-sort-vowels-in-a-string/) | Medium |
