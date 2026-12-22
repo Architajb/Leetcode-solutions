@@ -10,6 +10,7 @@
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Architajb/Leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
 | [0204-count-primes](https://github.com/Architajb/Leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Architajb/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
+| [2942-find-words-containing-character](https://github.com/Architajb/Leetcode-solutions/tree/main/2942-find-words-containing-character/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Architajb/Leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -70,6 +71,7 @@
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/Architajb/Leetcode-solutions/tree/main/2124-check-if-all-as-appears-before-all-bs/) | Easy |
 | [2325-decode-the-message](https://github.com/Architajb/Leetcode-solutions/tree/main/2325-decode-the-message/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/Architajb/Leetcode-solutions/tree/main/2785-sort-vowels-in-a-string/) | Medium |
+| [2942-find-words-containing-character](https://github.com/Architajb/Leetcode-solutions/tree/main/2942-find-words-containing-character/) | Easy |
 | [3174-clear-digits](https://github.com/Architajb/Leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
