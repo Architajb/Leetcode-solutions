@@ -64,6 +64,7 @@
 | ------- | ------- |
 | [0001-two-sum](https://github.com/Architajb/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [2325-decode-the-message](https://github.com/Architajb/Leetcode-solutions/tree/main/2325-decode-the-message/) | Easy |
+| [3146-permutation-difference-between-two-strings](https://github.com/Architajb/Leetcode-solutions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 ## String
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -72,6 +73,7 @@
 | [2325-decode-the-message](https://github.com/Architajb/Leetcode-solutions/tree/main/2325-decode-the-message/) | Easy |
 | [2785-sort-vowels-in-a-string](https://github.com/Architajb/Leetcode-solutions/tree/main/2785-sort-vowels-in-a-string/) | Medium |
 | [2942-find-words-containing-character](https://github.com/Architajb/Leetcode-solutions/tree/main/2942-find-words-containing-character/) | Easy |
+| [3146-permutation-difference-between-two-strings](https://github.com/Architajb/Leetcode-solutions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 | [3174-clear-digits](https://github.com/Architajb/Leetcode-solutions/tree/main/3174-clear-digits/) | Easy |
 ## Stack
 | Problem Name | Difficulty |
