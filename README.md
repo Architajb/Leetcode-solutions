@@ -8,6 +8,7 @@
 | [0001-two-sum](https://github.com/Architajb/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0018-4sum](https://github.com/Architajb/Leetcode-solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Architajb/Leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/Architajb/Leetcode-solutions/tree/main/0031-next-permutation/) | Medium |
 | [0204-count-primes](https://github.com/Architajb/Leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Architajb/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Architajb/Leetcode-solutions/tree/main/2942-find-words-containing-character/) | Easy |
@@ -17,6 +18,7 @@
 | ------- | ------- |
 | [0018-4sum](https://github.com/Architajb/Leetcode-solutions/tree/master/0018-4sum) |
 | [0026-remove-duplicates-from-sorted-array](https://github.com/Architajb/Leetcode-solutions/tree/main/0026-remove-duplicates-from-sorted-array/) | Easy |
+| [0031-next-permutation](https://github.com/Architajb/Leetcode-solutions/tree/main/0031-next-permutation/) | Medium |
 | [0541-reverse-string-ii](https://github.com/Architajb/Leetcode-solutions/tree/main/0541-reverse-string-ii/) | Easy |
 ## Sorting
 | Problem Name | Difficulty |
