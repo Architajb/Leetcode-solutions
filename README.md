@@ -13,6 +13,7 @@
 | [0229-majority-element-ii](https://github.com/Architajb/Leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Architajb/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [2942-find-words-containing-character](https://github.com/Architajb/Leetcode-solutions/tree/main/2942-find-words-containing-character/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/Architajb/Leetcode-solutions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Architajb/Leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Two Pointers
 | Problem Name | Difficulty |
@@ -37,6 +38,7 @@
 | [0204-count-primes](https://github.com/Architajb/Leetcode-solutions/tree/main/0204-count-primes/) | Medium |
 | [1295-find-numbers-with-even-number-of-digits](https://github.com/Architajb/Leetcode-solutions/tree/main/1295-find-numbers-with-even-number-of-digits/) | Easy |
 | [1492-the-kth-factor-of-n](https://github.com/Architajb/Leetcode-solutions/tree/main/1492-the-kth-factor-of-n/) | Medium |
+| [2965-find-missing-and-repeated-values](https://github.com/Architajb/Leetcode-solutions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/Architajb/Leetcode-solutions/tree/main/3736-minimum-moves-to-equal-array-elements-iii/) | Easy |
 ## Enumeration
 | Problem Name | Difficulty |
@@ -69,6 +71,7 @@
 | [0001-two-sum](https://github.com/Architajb/Leetcode-solutions/tree/main/0001-two-sum/) | Easy |
 | [0229-majority-element-ii](https://github.com/Architajb/Leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
 | [2325-decode-the-message](https://github.com/Architajb/Leetcode-solutions/tree/main/2325-decode-the-message/) | Easy |
+| [2965-find-missing-and-repeated-values](https://github.com/Architajb/Leetcode-solutions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 | [3146-permutation-difference-between-two-strings](https://github.com/Architajb/Leetcode-solutions/tree/main/3146-permutation-difference-between-two-strings/) | Easy |
 ## String
 | Problem Name | Difficulty |
@@ -96,4 +99,8 @@
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0229-majority-element-ii](https://github.com/Architajb/Leetcode-solutions/tree/main/0229-majority-element-ii/) | Medium |
+## Matrix
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [2965-find-missing-and-repeated-values](https://github.com/Architajb/Leetcode-solutions/tree/main/2965-find-missing-and-repeated-values/) | Easy |
 <!---LeetCode Topics End-->
