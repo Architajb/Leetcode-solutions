@@ -2,19 +2,18 @@ class Solution {
 public:
     vector<int> findMissingAndRepeatedValues(vector<vector<int>>& grid) {
         int n = grid.size();
+        vector<int> freq(n * n + 1, 0);
         int repeating = -1, missing = -1;
-        for (int num = 1; num <= n * n; num++) {
-            int count = 0;
-            for (int i = 0; i < n; i++) {
-                for (int j = 0; j < n; j++) {
-                    if (grid[i][j] == num) {
-                        count++;
-                    }
-                }
+
+        for (int i = 0; i < n; i++) {
+            for (int j = 0; j < n; j++) {
+                freq[grid[i][j]]++;
             }
-            if (count == 2)
+        }
+        for (int num = 1; num <= n * n; num++) {
+            if (freq[num] == 2)
                 repeating = num;
-            else if (count == 0)
+            else if (freq[num] == 0)
                 missing = num;
         }
         return {repeating, missing};
